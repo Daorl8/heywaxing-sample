@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>헤이뷰티 HEY BEAUTY | 울산 달동 슈가링왁싱 · 속눈썹펌 · 스킨플래닝</title>
+<meta name="description" content="울산 남구 달동 헤이뷰티. 천연 슈가페이스트 슈가링왁싱(브라질리언 · 페이스 · 바디) · 속눈썹펌 · 스킨플래닝 · 1:1 맞춤 시술 · 100% 예약제." />
+<link rel="canonical" href="https://heywaxing-sample.lgt3232.workers.dev/" />
+<meta name="theme-color" content="#888888" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:site_name" content="헤이뷰티 HEY BEAUTY" />
+<meta property="og:title" content="헤이뷰티 HEY BEAUTY | 울산 달동 슈가링왁싱" />
+<meta property="og:description" content="HEY WAXING : sugaring · 모근까지 깔끔하게, 울산 털순삭 전문 HEY" />
+<meta property="og:url" content="https://heywaxing-sample.lgt3232.workers.dev/" />
+<meta property="og:image" content="https://heywaxing-sample.lgt3232.workers.dev/og-hw-v01.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="favicon-hw-v01.png" type="image/png" />
+<!-- 시안 도메인 = heywaxing-sample.lgt3232.workers.dev. 고객 인계 시 grep lgt3232 → canonical·og:url·og:image·JSON-LD url/image 치환 -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BeautySalon",
+  "name": "헤이뷰티",
+  "alternateName": "HEY BEAUTY",
+  "url": "https://heywaxing-sample.lgt3232.workers.dev/",
+  "image": "https://heywaxing-sample.lgt3232.workers.dev/og-hw-v01.jpg",
+  "telephone": "+82-507-1340-5440",
+  "address": { "@type": "PostalAddress", "streetAddress": "도산로107번길 17 3층", "addressLocality": "남구", "addressRegion": "울산", "addressCountry": "KR" },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday"], "opens": "13:00", "closes": "20:30" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "10:00", "closes": "22:00" }
+  ],
+  "sameAs": ["https://www.instagram.com/hey_waxing_", "https://m.place.naver.com/place/1907936162/home", "https://blog.naver.com/heybeauty_2"]
+}
+</script>
+<link rel="preload" as="font" type="font/woff2" href="hw-pretendard-v01.woff2" crossorigin />
+<link rel="preload" as="font" type="font/woff2" href="hw-jakarta-i-v01.woff2" crossorigin />
+<script>document.documentElement.className+=' js';</script>
+<style>
+@font-face{ font-family:"HW Display"; font-style:italic; font-weight:700; font-display:swap; src:url("hw-jakarta-i-v01.woff2") format("woff2"); }
+@font-face{ font-family:"HW Latin"; font-style:normal; font-weight:300 700; font-display:swap; src:url("hw-jakarta-v01.woff2") format("woff2"); }
+@font-face{ font-family:"HW Sans"; font-style:normal; font-weight:400 700; font-display:swap; src:url("hw-pretendard-v01.woff2") format("woff2"); }
+
+/* 헤이뷰티 · "Gray Film" (v0.1) — 사장님 게시물(img 591152331)의 구겨진 비닐 회색 + 흰 굵은 이탤릭 영문 → 사이트 전체 결 · 하얀 창(카드) 구성은 따르지 않음(다올 지시) · 포인트 주황 #ED552C는 주 버튼 · 제목 끝 점만 · Plus Jakarta Sans + Pretendard · 모서리 2px(알약 태그만 예외 — CHANGELOG) */
+:root{
+  --gray:#888888;        /* 비닐 질감 평균(126–148) */
+  --white:#FFFFFF;       /* 큰 영문 제목 · 회색 위 3.0:1 이상(큰 글자만) */
+  --ink:#111111;         /* 본문 · 회색 위 4.6:1 이상 */
+  --orange:#ED552C;      /* 게시물 주황 · 글자는 ink(5.5:1) */
+  --dark:#2B2B2B;
+  --line:rgba(255,255,255,.6);
+  --line-d:rgba(17,17,17,.28);
+  --display:"HW Display","HW Latin",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
+  --latin:"HW Latin",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
+  --sans:"HW Sans",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  --wrap:1160px;
+  --gut:clamp(20px,5vw,56px);
+  --r:2px;
+  --head:68px;
+}
+*,*::before,*::after{ box-sizing:border-box; }
+html{ -webkit-text-size-adjust:100%; text-size-adjust:100%; }
+body{ margin:0; color:var(--ink); font-family:var(--sans); font-size:16px; line-height:1.8; word-break:keep-all; overflow-wrap:break-word; -webkit-font-smoothing:antialiased; background:var(--gray); }
+img{ display:block; max-width:100%; height:auto; }
+a{ color:inherit; text-decoration:none; }
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure{ margin:0; }
+ul,ol{ padding:0; list-style:none; }
+:focus-visible{ outline:2px solid var(--ink); outline-offset:3px; }
+.nw{ white-space:nowrap; }
+.wrap{ width:100%; max-width:var(--wrap); margin:0 auto; padding:0 var(--gut); }
+.skip{ position:absolute; left:-9999px; top:8px; background:var(--ink); color:var(--white); padding:8px 12px; z-index:300; }
+.skip:focus{ left:8px; }
+section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
+
+/* 구겨진 비닐 바탕(화면 뒤 고정 · 빌더 생성 이미지) */
+.film{ position:fixed; inset:0; z-index:-1; pointer-events:none; background:var(--gray) url("hw-crumple-v01.webp") center/cover no-repeat; }
+
+.btn{ display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:48px; padding:.55em 1.4em; border:1.5px solid var(--ink); border-radius:var(--r); font-size:.94rem; font-weight:700; color:var(--ink); background:transparent; transition:background-color .2s, color .2s, border-color .2s; }
+.btn.main{ background:var(--orange); border-color:var(--orange); }
+.btn svg{ width:18px; height:18px; flex:none; }
+@media (hover:hover){ .btn:hover{ background:var(--ink); border-color:var(--ink); color:var(--white); } }
+.btns{ display:flex; flex-wrap:wrap; gap:10px; }
+
+/* 헤더 */
+.site-head{ position:sticky; top:0; z-index:50; color:var(--white); background:#2B2B2B; }
+.site-head :focus-visible{ outline-color:var(--white); }
+.site-head .wrap{ display:flex; align-items:center; justify-content:space-between; gap:16px; min-height:68px; }
+.logo{ font-family:var(--display); font-style:italic; font-weight:700; font-size:1.35rem; letter-spacing:-.03em; line-height:1; white-space:nowrap; padding-right:.1em; }
+.logo i{ font-style:normal; color:var(--orange); }
+.nav{ display:flex; align-items:center; gap:24px; font-size:.92rem; font-weight:500; }
+@media (hover:hover){ .nav a:not(.btn):hover{ text-decoration:underline; text-underline-offset:4px; } }
+.nav .btn{ min-height:42px; padding:.35em 1.05em; font-size:.86rem; white-space:nowrap; }
+.site-head .btn.main{ color:var(--ink); }
+.snav{ display:flex; gap:18px; overflow-x:auto; padding:0 var(--gut) 10px; scrollbar-width:none; font-size:.86rem; font-weight:500; }
+.snav::-webkit-scrollbar{ display:none; }
+.snav a{ flex:none; }
+
+/* 공통 제목 */
+.sec{ padding:clamp(64px,9vw,124px) 0; }
+.head{ margin-bottom:clamp(30px,4.5vw,52px); }
+.head .no{ font-family:var(--latin); font-weight:600; font-size:.9rem; letter-spacing:.08em; }
+.head .no::after{ content:""; display:inline-block; width:40px; height:1.5px; margin-left:12px; vertical-align:middle; background:var(--ink); }
+.h2{ margin-top:6px; font-family:var(--display); font-style:italic; font-weight:700; font-size:clamp(2.7rem,8.4vw,6rem); line-height:.95; letter-spacing:-.045em; color:var(--white); padding-right:.08em; }
+.h2 .dot, .h1 .dot{ color:var(--orange); }
+.head .ko{ margin-top:14px; font-size:1rem; font-weight:700; }
+
+/* 히어로 */
+.hero{ position:relative; min-height:min(90vh,840px); display:grid; align-items:center; }
+.hero .wrap{ padding-top:clamp(44px,7vw,96px); padding-bottom:clamp(52px,7vw,96px); }
+.hero h1{ font-family:var(--display); font-style:italic; font-weight:700; font-size:clamp(3.6rem,17vw,12.5rem); line-height:.88; letter-spacing:-.05em; color:var(--white); padding-right:.08em; }
+.hero h1 span{ display:block; }
+.hero .cap{ margin-top:clamp(18px,2.4vw,28px); font-family:var(--latin); font-weight:300; font-size:clamp(1.55rem,3.6vw,2.4rem); line-height:1.2; letter-spacing:-.04em; color:var(--white); }
+.hero .kname{ margin-top:22px; font-size:1.05rem; font-weight:700; }
+.hero .quote{ margin-top:4px; font-size:clamp(1.05rem,2.2vw,1.2rem); font-weight:500; }
+.hero .btns{ margin-top:26px; }
+.pills{ display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin-top:clamp(28px,4vw,44px); }
+.pills li{ display:inline-flex; align-items:center; justify-content:center; min-height:38px; padding:0 1.2em; border:1.5px solid var(--white); border-radius:999px; font-family:var(--latin); font-weight:600; font-size:.82rem; letter-spacing:-.01em; white-space:nowrap; }
+.pills .hrt{ width:38px; padding:0; }
+.pills .hrt svg{ width:16px; height:16px; color:var(--white); }
+
+/* Hello */
+.hello{ display:grid; gap:clamp(28px,4vw,56px); align-items:center; }
+.hello .txt p:not([class]){ margin-top:14px; }
+.hello .lead{ font-size:clamp(1.15rem,2.4vw,1.35rem); font-weight:700; }
+.badge{ display:flex; align-items:center; gap:10px; margin-top:24px; padding-top:18px; border-top:1.5px solid var(--line); font-weight:700; }
+.badge svg{ width:22px; height:22px; flex:none; }
+.hello figure img{ width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:var(--r); }
+.hello figcaption{ margin-top:10px; font-size:.9rem; font-weight:600; }
+
+/* Why Sugaring */
+.why{ display:grid; gap:0; border-top:1.5px solid var(--line); }
+.why li{ display:grid; grid-template-columns:auto minmax(0,1fr); gap:clamp(18px,3vw,40px); align-items:center; padding:clamp(22px,3vw,34px) 0; border-bottom:1.5px solid var(--line); }
+.why .n{ font-family:var(--display); font-style:italic; font-weight:700; font-size:clamp(2.6rem,6vw,4.4rem); line-height:1; letter-spacing:-.05em; color:var(--white); padding-right:.08em; }
+.why p{ font-size:clamp(1.1rem,2.4vw,1.45rem); font-weight:700; line-height:1.55; }
+
+/* Our Care */
+.cares{ display:grid; gap:0; border-top:1.5px solid var(--line); }
+.care{ padding:clamp(22px,3vw,34px) 0; border-bottom:1.5px solid var(--line); }
+.care .en{ font-family:var(--latin); font-weight:600; font-size:.84rem; letter-spacing:.12em; }
+.care h3{ margin-top:8px; font-size:1.15rem; font-weight:700; line-height:1.55; }
+.care small{ display:block; margin-top:6px; font-size:.92rem; font-weight:500; }
+
+/* Menu */
+.menu{ border-top:1.5px solid var(--line); }
+.menu .row{ display:grid; gap:6px 24px; padding:clamp(18px,2.6vw,26px) 0; border-bottom:1.5px solid var(--line); }
+.menu .cat{ font-family:var(--latin); font-weight:600; font-size:.84rem; letter-spacing:.1em; }
+.menu .cat b{ display:block; margin-top:2px; font-family:var(--display); font-style:italic; font-weight:700; font-size:clamp(1.7rem,3.6vw,2.4rem); line-height:1.05; letter-spacing:-.04em; color:var(--white); padding-right:.08em; }
+.menu .items{ align-self:center; font-size:1.05rem; font-weight:600; }
+.menu .price{ display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:4px 16px; }
+.menu .price b{ font-weight:700; font-variant-numeric:tabular-nums; white-space:nowrap; }
+.mnote{ margin-top:20px; font-size:.92rem; font-weight:500; }
+
+/* The Room */
+.roomg{ display:grid; gap:clamp(24px,4vw,56px); align-items:end; }
+.roomg img{ width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:var(--r); }
+.tags{ display:flex; flex-wrap:wrap; gap:10px; }
+.tags li{ display:inline-flex; align-items:center; min-height:40px; padding:0 1.1em; border:1.5px solid var(--ink); border-radius:999px; font-weight:700; white-space:nowrap; }
+.roomg .say{ margin-top:22px; font-family:var(--display); font-style:italic; font-weight:700; font-size:clamp(2.2rem,5vw,3.6rem); line-height:1; letter-spacing:-.045em; color:var(--white); padding-right:.08em; }
+
+/* Visit */
+.visit .grid{ display:grid; gap:28px; align-items:start; }
+.info{ border-top:1.5px solid var(--line); }
+.info .row{ display:grid; grid-template-columns:72px minmax(0,1fr); gap:12px; padding:14px 0; border-bottom:1.5px solid var(--line); font-size:.98rem; }
+.info .row dt{ font-weight:700; }
+.info .row dd{ font-weight:500; }
+.info .row dd a{ text-decoration:underline; text-underline-offset:3px; }
+.info .row dd small{ display:block; margin-top:2px; font-size:.9rem; }
+.hrs{ display:grid; grid-template-columns:auto minmax(0,1fr); gap:0 14px; }
+.hrs b{ font-weight:700; }
+.visit .btns{ margin-top:24px; }
+.mapframe{ display:block; width:100%; height:420px; border:0; border-radius:var(--r); filter:grayscale(1) contrast(.95); }
+
+/* 푸터 · 하단 바 */
+.site-foot{ background:var(--dark); color:var(--white); padding:52px 0 calc(96px + env(safe-area-inset-bottom)); font-size:.9rem; }
+.site-foot :focus-visible{ outline-color:var(--white); }
+.site-foot .fl{ font-family:var(--display); font-style:italic; font-weight:700; font-size:2.2rem; line-height:1; letter-spacing:-.045em; padding-right:.08em; }
+.site-foot .fl i{ font-style:normal; color:var(--orange); }
+.site-foot p{ margin-top:12px; }
+.site-foot .links{ margin-top:16px; display:flex; flex-wrap:wrap; gap:8px 18px; }
+.site-foot .links a{ text-decoration:underline; text-underline-offset:3px; }
+.site-foot .copy{ margin-top:18px; font-size:.8rem; }
+.quick{ position:fixed; left:0; right:0; bottom:0; z-index:60; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); background:var(--dark); color:var(--white); padding-bottom:env(safe-area-inset-bottom); }
+.quick a{ display:flex; align-items:center; justify-content:center; text-align:center; min-height:54px; padding:8px 4px; font-size:.9rem; font-weight:700; line-height:1.3; border-left:1px solid rgba(255,255,255,.18); }
+.quick a:first-child{ border-left:0; background:var(--orange); color:var(--ink); }
+.quick :focus-visible{ outline:2px solid var(--white); outline-offset:-4px; }
+.quick a:first-child:focus-visible{ outline-color:var(--ink); }
+
+/* 나타나기 */
+.js .reveal{ opacity:0; transform:translateY(16px); transition:opacity .8s ease, transform .8s ease; }
+.js .reveal.is-in{ opacity:1; transform:none; }
+@media (prefers-reduced-motion:reduce){ .js .reveal{ transform:none; transition:opacity .4s; } }
+
+@media (min-width:760px){
+  .cares{ grid-template-columns:repeat(3,minmax(0,1fr)); gap:0 32px; border-top:0; }
+  .care{ border-top:1.5px solid var(--line); }
+  .menu .row{ grid-template-columns:minmax(0,5fr) minmax(0,7fr); }
+}
+@media (min-width:900px){
+  .snav{ display:none; }
+  .quick{ display:none; }
+  .site-foot{ padding-bottom:52px; }
+  .hello{ grid-template-columns:minmax(0,7fr) minmax(0,5fr); }
+  .roomg{ grid-template-columns:minmax(0,6fr) minmax(0,5fr); }
+  .visit .grid{ grid-template-columns:minmax(0,5fr) minmax(0,6fr); gap:44px; }
+  .mapframe{ height:480px; }
+}
+@media (max-width:899.98px){
+  :root{ --head:104px; }
+  .site-head .wrap{ min-height:62px; }
+  .nav a:not(.btn){ display:none; }
+  .hero{ min-height:0; }
+}
+@media (max-width:899.98px) and (max-height:700px){
+  .hero .wrap{ padding-top:26px; padding-bottom:40px; }
+  .hero .cap{ margin-top:14px; }
+  .hero .kname{ margin-top:14px; }
+  .hero .btns{ margin-top:18px; }
+}
+@media (max-width:479.98px){
+  .hero .btns{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+  .hero .btn.main{ grid-column:1 / -1; }
+  .hero .btn:not(.main){ padding:.55em .4em; font-size:.86rem; }
+  .hero .btn:not(.main) svg{ display:none; }
+}
+@media (max-width:399.98px){
+  .info .row{ grid-template-columns:minmax(0,1fr); gap:2px; }
+  .snav{ gap:14px; }
+  .nav .btn{ padding:.35em .75em; font-size:.82rem; }
+}
+@media (max-width:359.98px){
+  .logo{ font-size:1.2rem; }
+  .hero .btn:not(.main){ font-size:.82rem; }
+  .quick a{ font-size:.84rem; }
+  .pills li{ padding:0 .9em; }
+}
+@media (max-height:500px){ .snav{ display:none; } }
+@media print{
+  .film{ display:none; }
+  .js .reveal{ opacity:1; transform:none; transition:none; }
+  .quick, .site-head{ display:none; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<div class="film" aria-hidden="true"></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 4.5c4.7 0 8.5 3 8.5 6.7s-3.8 6.7-8.5 6.7c-.8 0-1.6-.1-2.4-.3L5.5 19.5l1.1-3.3C4.7 15 3.5 13.2 3.5 11.2 3.5 7.5 7.3 4.5 12 4.5Z"/></symbol>
+  <symbol id="i-call" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M6.6 3.5 9 3.9l1.2 3.9-1.9 1.6a12 12 0 0 0 6.3 6.3l1.6-1.9 3.9 1.2.4 2.4c.1.9-.6 1.7-1.5 1.7A16.7 16.7 0 0 1 4.9 5c0-.9.8-1.6 1.7-1.5Z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-6.5-6.1-6.5-11A6.5 6.5 0 0 1 18.5 10c0 4.9-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></g></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path fill="currentColor" d="M12 20.3 10.7 19C6 14.8 3 12.1 3 8.8 3 6.1 5.1 4 7.8 4c1.5 0 3 .7 4.2 1.9C13.2 4.7 14.7 4 16.2 4 18.9 4 21 6.1 21 8.8c0 3.3-3 6-7.7 10.2L12 20.3Z"/></symbol>
+  <symbol id="i-medal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M8 3h8l-2.2 6.2M8 3l2.2 6.2"/><circle cx="12" cy="15" r="5.5"/><path d="m12 12.4.9 1.8 2 .3-1.4 1.4.3 2-1.8-.9-1.8.9.3-2-1.4-1.4 2-.3Z"/></g></symbol>
+</svg>
+
+<header class="site-head" id="top">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="헤이뷰티 처음으로" lang="en">HEY BEAUTY<i aria-hidden="true">.</i></a>
+    <nav class="nav" aria-label="주요 메뉴"><a href="#hello">소개</a><a href="#sugaring">슈가링</a><a href="#menu">메뉴</a><a href="#room">공간</a><a href="#visit">오시는 길</a><a class="btn main" href="https://pf.kakao.com/_bxhNxmxj" target="_blank" rel="noopener">카톡 예약 · 상담</a></nav>
+  </div>
+  <nav class="snav" aria-label="섹션 바로가기"><a href="#hello">소개</a><a href="#sugaring">슈가링</a><a href="#care">케어</a><a href="#menu">메뉴</a><a href="#room">공간</a><a href="#visit">오시는 길</a></nav>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-h">
+    <div class="wrap">
+      <h1 id="hero-h" lang="en"><span>HEY</span> <span>BEAUTY</span></h1>
+      <p class="cap" lang="en">HEY WAXING : sugaring</p>
+      <p class="kname">헤이뷰티 · 울산 달동</p>
+      <p class="quote">모근까지 깔끔하게, <span class="nw">울산 털순삭 전문 HEY</span></p>
+      <div class="btns">
+        <a class="btn main" href="https://pf.kakao.com/_bxhNxmxj" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-chat"/></svg>카톡 예약 · 상담</a>
+        <a class="btn" href="https://map.naver.com/p/entry/place/1907936162" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pin"/></svg>네이버 플레이스</a>
+        <a class="btn" href="tel:050713405440"><svg aria-hidden="true"><use href="#i-call"/></svg>0507-1340-5440</a>
+      </div>
+      <ul class="pills" lang="en" aria-label="헤이뷰티 · 헤이 슈가 왁싱">
+        <li class="hrt" aria-hidden="true"><svg><use href="#i-heart"/></svg></li>
+        <li>HEY BEAUTY</li>
+        <li>HEY SUGAR WAXING</li>
+        <li class="hrt" aria-hidden="true"><svg><use href="#i-heart"/></svg></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec" id="hello" aria-labelledby="he-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="no" lang="en">01</p>
+        <h2 class="h2" id="he-h" lang="en">Hello<span class="dot" aria-hidden="true">.</span></h2>
+      </div>
+      <div class="hello">
+        <div class="txt reveal">
+          <p class="lead">안녕하세요. 울산 달동 <span class="nw">' 헤이뷰티 '</span> <span class="nw">입니다 :-)</span></p>
+          <p>1:1 맞춤 상담을 통해 고객님 한분한분 니즈에 맞추어 시술을 진행해 드리고 있습니다!</p>
+          <p>늘 편안하고 쾌적한 공간에서의 시술이 되도록 항상 노력하겠습니다.</p>
+          <p>헤이뷰티만의 특별함을 <span class="nw">느껴보세요:)</span></p>
+          <p class="badge"><svg aria-hidden="true"><use href="#i-medal"/></svg>슈가엘 코리아 정식 교육 인증기관</p>
+        </div>
+        <figure class="reveal">
+          <img src="hw-hi-v01.webp" alt="주황색 수납장 위 하얀 벽에 주황 글씨 「Hi」가 쓰인 매장 입구" width="900" height="900" loading="lazy" decoding="async" />
+          <figcaption>왁싱에 진심인 HEY</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="sugaring" aria-labelledby="su-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="no" lang="en">02</p>
+        <h2 class="h2" id="su-h" lang="en">Why Sugaring<span class="dot" aria-hidden="true">.</span></h2>
+        <p class="ko">슈가링왁싱</p>
+      </div>
+      <ol class="why">
+        <li class="reveal"><span class="n" lang="en" aria-hidden="true">01</span><p>물, 설탕, 레몬 100% 천연성분</p></li>
+        <li class="reveal"><span class="n" lang="en" aria-hidden="true">02</span><p>젤리같은 제형으로 <span class="nw">굳히는 시간이</span> 따로 필요하지 않다</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec" id="care" aria-labelledby="ca-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="no" lang="en">03</p>
+        <h2 class="h2" id="ca-h" lang="en">Our Care<span class="dot" aria-hidden="true">.</span></h2>
+        <p class="ko">헤이뷰티 케어</p>
+      </div>
+      <div class="cares">
+        <div class="care reveal">
+          <p class="en" lang="en">EWG ALL GREEN</p>
+          <h3>피부에 닿는 모든 제품은 EWG 올그린 <span class="nw">등급 사용</span></h3>
+          <small>( 미스트 / 파우더 / 진정겔 / <span class="nw">진정수분크림)</span></small>
+        </div>
+        <div class="care reveal">
+          <p class="en" lang="en">HYGIENE</p>
+          <h3>철저한 위생관리</h3>
+          <small>( 1인 1기구 1소독 / 관리용 제품 일회용 사용 <span class="nw">후 폐기)</span></small>
+        </div>
+        <div class="care reveal">
+          <p class="en" lang="en">CONSULTING</p>
+          <h3>시술 전,후 상담을 통해 주의 사항 및 관리 방법 <span class="nw">등 안내</span></h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="menu" aria-labelledby="me-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="no" lang="en">04</p>
+        <h2 class="h2" id="me-h" lang="en">Menu<span class="dot" aria-hidden="true">.</span></h2>
+        <p class="ko">슈가링왁싱, 속눈썹펌 전문샵</p>
+      </div>
+      <div class="menu">
+        <div class="row reveal"><p class="cat" lang="en">SUGARING WAXING<b>Brazilian</b></p><p class="items">브라질리언</p></div>
+        <div class="row reveal"><p class="cat" lang="en">SUGARING WAXING<b>Face</b></p><p class="items">눈썹&nbsp;· 인중&nbsp;· 구렛나루&nbsp;· 풀페이스&nbsp;· 뒷목</p></div>
+        <div class="row reveal"><p class="cat" lang="en">SUGARING WAXING<b>Body</b></p><p class="items">겨드랑이&nbsp;· 팔 전체&nbsp;· 손&nbsp;· 복부&nbsp;· <span class="nw">다리 half</span>&nbsp;· 다리 전체&nbsp;· 발</p></div>
+        <div class="row reveal"><p class="cat" lang="en">EYELASH<b>Eyelash Perm</b></p><p class="items">속눈썹펌</p></div>
+        <div class="row reveal"><p class="cat" lang="en">SKIN CARE<b>Skin Planning</b></p><p class="items price"><span>스킨플래닝+물방울수분&amp;진정관리</span><b>70,000원</b></p></div>
+      </div>
+      <p class="mnote">부위별 가격은 카카오채널로 문의해 주세요.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="room" aria-labelledby="ro-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="no" lang="en">05</p>
+        <h2 class="h2" id="ro-h" lang="en">The Room<span class="dot" aria-hidden="true">.</span></h2>
+        <p class="ko">관리실</p>
+      </div>
+      <div class="roomg">
+        <img class="reveal" src="hw-room-v01.webp" alt="커튼 옆 관리 침대와 벽에 걸린 주황색 「HEYBEAUTY」 깃발" width="960" height="1200" loading="lazy" decoding="async" />
+        <div class="reveal">
+          <ul class="tags"><li>1:1 맞춤 시술</li><li>100% 예약제</li><li>샤워실O</li></ul>
+          <p class="say" lang="en">HEY SUGAR WAXING</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec visit" id="visit" aria-labelledby="vi-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="no" lang="en">06</p>
+        <h2 class="h2" id="vi-h" lang="en">Visit<span class="dot" aria-hidden="true">.</span></h2>
+        <p class="ko">오시는 길</p>
+      </div>
+      <div class="grid">
+        <div class="reveal">
+          <dl class="info">
+            <div class="row"><dt>주소</dt><dd>울산 남구 도산로107번길 17 <span class="nw">3층 헤이뷰티</span></dd></div>
+            <div class="row"><dt>찾기</dt><dd>울산 달동 여천천 부근 빨래방 옆 총각네 초밥집 건물 3층 <span class="nw">' 헤이뷰티 '</span></dd></div>
+            <div class="row"><dt>주차</dt><dd>건물 1층에 해주시면 됩니다.</dd></div>
+            <div class="row"><dt>시간</dt><dd><span class="hrs"><b>월 · 화</b><span class="nw">13:00 - 20:30</span><b>수 – 일</b><span class="nw">10:00 - 22:00</span></span><small>이외 시간은 전화 또는 문자 <span class="nw">주세요 : )</span></small></dd></div>
+            <div class="row"><dt>문의</dt><dd><a class="nw" href="tel:050713405440">0507-1340-5440</a> · <a href="https://pf.kakao.com/_bxhNxmxj" target="_blank" rel="noopener">카카오채널</a><small>시술 중에는 문의 확인이 어려워 답변이 늦을 수 있습니다. 순차적으로 확인 후 안내 <span class="nw">도와드릴께요 :-)</span></small></dd></div>
+          </dl>
+          <div class="btns"><a class="btn main" href="https://pf.kakao.com/_bxhNxmxj" target="_blank" rel="noopener">카톡 예약 · 상담</a><a class="btn" href="https://map.naver.com/p/entry/place/1907936162" target="_blank" rel="noopener">네이버 지도</a></div>
+        </div>
+        <iframe class="mapframe reveal" src="https://www.google.com/maps?q=%EC%9A%B8%EC%82%B0%20%EB%82%A8%EA%B5%AC%20%EB%8F%84%EC%82%B0%EB%A1%9C107%EB%B2%88%EA%B8%B8%2017&amp;z=17&amp;output=embed" title="헤이뷰티 위치 지도 · 울산 남구 도산로107번길 17" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p class="fl" lang="en">HEY BEAUTY<i aria-hidden="true">.</i></p>
+    <p>헤이뷰티 · 울산 남구 도산로107번길 17 <span class="nw">3층 ·</span> <a class="nw" href="tel:050713405440">0507-1340-5440</a></p>
+    <p class="links"><a href="https://pf.kakao.com/_bxhNxmxj" target="_blank" rel="noopener">카카오채널</a><a href="https://m.place.naver.com/place/1907936162/home" target="_blank" rel="noopener">네이버 플레이스</a><a href="https://blog.naver.com/heybeauty_2" target="_blank" rel="noopener">네이버 블로그</a><a href="https://www.instagram.com/hey_waxing_" target="_blank" rel="noopener">인스타그램 <span class="nw">@hey_waxing_</span></a></p>
+    <p class="copy">© 헤이뷰티 HEY BEAUTY</p>
+  </div>
+</footer>
+
+<nav class="quick" aria-label="빠른 연락">
+  <a href="https://pf.kakao.com/_bxhNxmxj" target="_blank" rel="noopener">카톡 예약 · 상담</a>
+  <a href="https://map.naver.com/p/entry/place/1907936162" target="_blank" rel="noopener">네이버 플레이스</a>
+  <a href="tel:050713405440">전화</a>
+</nav>
+
+<script>
+(function(){
+  var items=[].slice.call(document.querySelectorAll('.reveal'));
+  var show=function(el){ el.classList.add('is-in'); };
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ show(e.target); io.unobserve(e.target); } }); }, {threshold:.02});
+    items.forEach(function(el){ io.observe(el); });
+  } else { items.forEach(show); }
+  setTimeout(function(){
+    if(!('IntersectionObserver' in window) || document.visibilityState==='hidden'){ items.forEach(show); return; }
+    items.forEach(function(el){ if(el.getBoundingClientRect().top < window.innerHeight){ show(el); } });
+  }, 1600);
+  var tk=false;
+  window.addEventListener('scroll',function(){ if(tk) return; tk=true; requestAnimationFrame(function(){ tk=false; items.forEach(function(el){ if(!el.classList.contains('is-in') && el.getBoundingClientRect().top < window.innerHeight){ show(el); } }); }); },{passive:true});
+
+  /* 앵커 이동(R-25) */
+  document.addEventListener('click',function(e){
+    var a=e.target.closest ? e.target.closest('a[href^="#"]') : null; if(!a) return;
+    var id=a.getAttribute('href'); if(id.length<2) return;
+    var el=document.querySelector(id); if(!el) return;
+    e.preventDefault();
+    var head=document.querySelector('.site-head'); var off=(head ? head.getBoundingClientRect().height : 0)+10;
+    var y0=window.pageYOffset, y1=(id==='#top') ? 0 : Math.max(0, el.getBoundingClientRect().top+y0-off);
+    var dur=650, s0=null, done=false;
+    function ease(p){ return p<.5 ? 4*p*p*p : 1-Math.pow(-2*p+2,3)/2; }
+    function stop(){ done=true; window.removeEventListener('wheel',stop); window.removeEventListener('touchstart',stop); }
+    function finish(){ stop(); if(id!=='#top'){ if(!el.hasAttribute('tabindex')){ el.setAttribute('tabindex','-1'); } el.focus({preventScroll:true}); } }
+    window.addEventListener('wheel',stop,{passive:true}); window.addEventListener('touchstart',stop,{passive:true});
+    function step(ts){ if(done) return; if(s0===null) s0=ts; var p=Math.min((ts-s0)/dur,1); window.scrollTo(0, y0+(y1-y0)*ease(p)); if(p<1){ requestAnimationFrame(step); } else { finish(); } }
+    requestAnimationFrame(step);
+    setTimeout(function(){ if(!done){ window.scrollTo(0,y1); finish(); } }, dur+300);
+    if(history.pushState){ history.pushState(null,'',id); }
+  });
+})();
+</script>
+</body>
+</html>
