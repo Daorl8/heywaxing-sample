@@ -13,7 +13,7 @@
 <meta property="og:title" content="헤이뷰티 HEY BEAUTY | 울산 달동 슈가링왁싱" />
 <meta property="og:description" content="HEY WAXING : sugaring · 모근까지 깔끔하게, 울산 털순삭 전문 HEY" />
 <meta property="og:url" content="https://heywaxing-sample.lgt3232.workers.dev/" />
-<meta property="og:image" content="https://heywaxing-sample.lgt3232.workers.dev/og-hw-v02.jpg" />
+<meta property="og:image" content="https://heywaxing-sample.lgt3232.workers.dev/og-hw-v03.jpg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta name="twitter:card" content="summary_large_image" />
@@ -26,7 +26,7 @@
   "name": "헤이뷰티",
   "alternateName": "HEY BEAUTY",
   "url": "https://heywaxing-sample.lgt3232.workers.dev/",
-  "image": "https://heywaxing-sample.lgt3232.workers.dev/og-hw-v02.jpg",
+  "image": "https://heywaxing-sample.lgt3232.workers.dev/og-hw-v03.jpg",
   "telephone": "+82-507-1340-5440",
   "address": { "@type": "PostalAddress", "streetAddress": "도산로107번길 17 3층", "addressLocality": "남구", "addressRegion": "울산", "addressCountry": "KR" },
   "openingHoursSpecification": [
@@ -48,11 +48,11 @@
 :root{
   --gray:#CBCBCB;        /* 밝은 비닐 질감 평균(194–214) · v0.2 다올 「밝은 회색으로」 */
   --white:#FFFFFF;       /* 짙은 헤더 · 푸터 · 하단 바 글자 */
-  --title:#2B2B2B;       /* 큰 영문 제목 · 밝은 회색 위 9:1 이상 */
+  --title:#F5F4F5;       /* 큰 영문 제목 · 레퍼런스 실측 흰색(img 591152331 · 611280515) · 회색 위 약 1.6:1 — 다올 「규칙에 안 맞더라도 그대로」 */
   --ink:#111111;         /* 본문 · 회색 위 4.6:1 이상 */
   --orange:#ED552C;      /* 게시물 주황 · 글자는 ink(5.5:1) */
   --dark:#2B2B2B;
-  --line:rgba(17,17,17,.32);
+  --line:rgba(245,244,245,.85);
   --line-d:rgba(17,17,17,.28);
   --display:"HW Display","HW Latin",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
   --latin:"HW Latin",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
@@ -118,9 +118,9 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
 .hero .quote{ margin-top:4px; font-size:clamp(1.05rem,2.2vw,1.2rem); font-weight:500; }
 .hero .btns{ margin-top:26px; }
 .pills{ display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin-top:clamp(28px,4vw,44px); }
-.pills li{ display:inline-flex; align-items:center; justify-content:center; min-height:38px; padding:0 1.2em; border:1.5px solid var(--ink); border-radius:999px; font-family:var(--latin); font-weight:600; font-size:.82rem; letter-spacing:-.01em; white-space:nowrap; }
+.pills li{ display:inline-flex; align-items:center; justify-content:center; min-height:38px; padding:0 1.2em; border:1.5px solid var(--title); border-radius:999px; color:var(--title); font-family:var(--latin); font-weight:600; font-size:.82rem; letter-spacing:-.01em; white-space:nowrap; }
 .pills .hrt{ width:38px; padding:0; }
-.pills .hrt svg{ width:16px; height:16px; color:var(--orange); }
+.pills .hrt svg{ width:16px; height:16px; color:var(--title); }
 
 /* Hello */
 .hello{ display:grid; gap:clamp(28px,4vw,56px); align-items:center; }
