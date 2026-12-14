@@ -36,13 +36,13 @@
   "sameAs": ["https://www.instagram.com/hey_waxing_", "https://m.place.naver.com/place/1907936162/home", "https://blog.naver.com/heybeauty_2"]
 }
 </script>
-<link rel="preload" as="font" type="font/woff2" href="hw-pretendard-v01.woff2" crossorigin />
+<link rel="preload" as="font" type="font/woff2" href="hw-pretendard-v02.woff2" crossorigin />
 <link rel="preload" as="font" type="font/woff2" href="hw-jakarta-i-v01.woff2" crossorigin />
 <script>document.documentElement.className+=' js';</script>
 <style>
 @font-face{ font-family:"HW Display"; font-style:italic; font-weight:700; font-display:swap; src:url("hw-jakarta-i-v01.woff2") format("woff2"); }
 @font-face{ font-family:"HW Latin"; font-style:normal; font-weight:300 700; font-display:swap; src:url("hw-jakarta-v01.woff2") format("woff2"); }
-@font-face{ font-family:"HW Sans"; font-style:normal; font-weight:400 700; font-display:swap; src:url("hw-pretendard-v01.woff2") format("woff2"); }
+@font-face{ font-family:"HW Sans"; font-style:normal; font-weight:400 700; font-display:swap; src:url("hw-pretendard-v02.woff2") format("woff2"); }
 
 /* 헤이뷰티 · "Gray Film" (v0.1) — 사장님 게시물(img 591152331)의 구겨진 비닐 회색 + 흰 굵은 이탤릭 영문 → 사이트 전체 결 · 하얀 창(카드) 구성은 따르지 않음(다올 지시) · 포인트 주황 #ED552C는 주 버튼 · 제목 끝 점만 · Plus Jakarta Sans + Pretendard · 모서리 2px(알약 태그만 예외 — CHANGELOG) */
 :root{
@@ -154,6 +154,22 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
 .menu .price b{ font-weight:700; font-variant-numeric:tabular-nums; white-space:nowrap; }
 .mnote{ margin-top:20px; font-size:.92rem; font-weight:500; }
 
+/* Before & After (v0.3 다올 「사진 다 넣자」 · 전후 사진 규칙 예외) */
+.ba{ display:grid; gap:16px; align-items:start; }
+.ba figure{ position:relative; }
+.ba img{ width:100%; height:auto; border-radius:var(--r); }
+.ba .chips{ position:absolute; top:10px; left:10px; right:10px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); pointer-events:none; }
+.ba .tb .chips{ top:10px; bottom:42px; right:auto; grid-template-columns:auto; grid-template-rows:repeat(2,minmax(0,1fr)); }
+.ba .chips span{ justify-self:start; align-self:start; padding:.3em .7em; border-radius:var(--r); background:rgba(17,17,17,.74); color:var(--white); font-family:var(--latin); font-weight:600; font-size:.7rem; letter-spacing:.14em; line-height:1.2; }
+.ba figcaption{ margin-top:10px; font-weight:700; }
+.ba figcaption span{ font-family:var(--latin); font-weight:600; font-size:.84rem; letter-spacing:.1em; }
+.hint{ margin:-8px 0 12px; font-size:.88rem; font-weight:500; }
+.subhead{ margin-top:clamp(40px,6vw,64px); margin-bottom:16px; }
+.subhead .en{ font-family:var(--latin); font-weight:600; font-size:.84rem; letter-spacing:.12em; }
+.subhead h3{ margin-top:2px; font-family:var(--display); font-style:italic; font-weight:700; font-size:clamp(1.7rem,3.6vw,2.4rem); line-height:1.05; letter-spacing:-.04em; color:var(--title); padding-right:.08em; }
+.lashes{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
+.lashes img{ width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:var(--r); }
+
 /* The Room */
 .roomg{ display:grid; gap:clamp(24px,4vw,56px); align-items:end; }
 .roomg img{ width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:var(--r); }
@@ -194,7 +210,14 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
 .js .reveal.is-in{ opacity:1; transform:none; }
 @media (prefers-reduced-motion:reduce){ .js .reveal{ transform:none; transition:opacity .4s; } }
 
+@media (max-width:759.98px){
+  .ba{ grid-auto-flow:column; grid-auto-columns:86%; overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:thin; padding-bottom:10px; }
+  .ba figure{ scroll-snap-align:start; }
+}
 @media (min-width:760px){
+  .hint{ display:none; }
+  .ba{ grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px 20px; }
+  .lashes{ grid-template-columns:repeat(4,minmax(0,1fr)); }
   .cares{ grid-template-columns:repeat(3,minmax(0,1fr)); gap:0 32px; border-top:0; }
   .care{ border-top:1.5px solid var(--line); }
   .menu .row{ grid-template-columns:minmax(0,5fr) minmax(0,7fr); }
@@ -205,6 +228,7 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
   .site-foot{ padding-bottom:52px; }
   .hello{ grid-template-columns:minmax(0,7fr) minmax(0,5fr); }
   .roomg{ grid-template-columns:minmax(0,6fr) minmax(0,5fr); }
+  .ba{ grid-template-columns:repeat(3,minmax(0,1fr)); }
   .visit .grid{ grid-template-columns:minmax(0,5fr) minmax(0,6fr); gap:44px; }
   .mapframe{ height:480px; }
 }
@@ -263,9 +287,9 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
 <header class="site-head" id="top">
   <div class="wrap">
     <a class="logo" href="#top" aria-label="헤이뷰티 처음으로" lang="en">HEY BEAUTY<i aria-hidden="true">.</i></a>
-    <nav class="nav" aria-label="주요 메뉴"><a href="#hello">소개</a><a href="#sugaring">슈가링</a><a href="#menu">메뉴</a><a href="#room">공간</a><a href="#visit">오시는 길</a><a class="btn main" href="https://pf.kakao.com/_bxhNxmxj" target="_blank" rel="noopener">카톡 예약 · 상담</a></nav>
+    <nav class="nav" aria-label="주요 메뉴"><a href="#hello">소개</a><a href="#sugaring">슈가링</a><a href="#menu">메뉴</a><a href="#ba">전후 사진</a><a href="#room">공간</a><a href="#visit">오시는 길</a><a class="btn main" href="https://pf.kakao.com/_bxhNxmxj" target="_blank" rel="noopener">카톡 예약 · 상담</a></nav>
   </div>
-  <nav class="snav" aria-label="섹션 바로가기"><a href="#hello">소개</a><a href="#sugaring">슈가링</a><a href="#care">케어</a><a href="#menu">메뉴</a><a href="#room">공간</a><a href="#visit">오시는 길</a></nav>
+  <nav class="snav" aria-label="섹션 바로가기"><a href="#hello">소개</a><a href="#sugaring">슈가링</a><a href="#care">케어</a><a href="#menu">메뉴</a><a href="#ba">전후 사진</a><a href="#room">공간</a><a href="#visit">오시는 길</a></nav>
 </header>
 
 <main id="main">
@@ -369,10 +393,42 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
     </div>
   </section>
 
-  <section class="sec" id="room" aria-labelledby="ro-h">
+  <section class="sec" id="ba" aria-labelledby="ba-h">
     <div class="wrap">
       <div class="head reveal">
         <p class="no" lang="en">05</p>
+        <h2 class="h2" id="ba-h" lang="en">Before &amp; After<span class="dot" aria-hidden="true">.</span></h2>
+        <p class="ko" lang="en">HEY WAXING : sugaring</p>
+      </div>
+      <p class="hint">옆으로 넘겨 보세요 →</p>
+      <div class="ba reveal">
+        <figure><img src="hw-ba-brow-v01.webp" alt="눈썹 슈가링왁싱 전(왼쪽)과 후(오른쪽)" width="900" height="574" loading="lazy" decoding="async" /><p class="chips" aria-hidden="true" lang="en"><span>BEFORE</span><span>AFTER</span></p><figcaption><span lang="en">FACE</span> – 눈썹</figcaption></figure>
+        <figure><img src="hw-ba-fullface-v01.webp" alt="풀페이스 슈가링왁싱 전(왼쪽)과 후(오른쪽)" width="900" height="575" loading="lazy" decoding="async" /><p class="chips" aria-hidden="true" lang="en"><span>BEFORE</span><span>AFTER</span></p><figcaption><span lang="en">FACE</span> – 풀페이스</figcaption></figure>
+        <figure><img src="hw-ba-philtrum-v01.webp" alt="인중 슈가링왁싱 전(왼쪽)과 후(오른쪽)" width="900" height="573" loading="lazy" decoding="async" /><p class="chips" aria-hidden="true" lang="en"><span>BEFORE</span><span>AFTER</span></p><figcaption><span lang="en">FACE</span> – 인중</figcaption></figure>
+        <figure><img src="hw-ba-sideburn-v01.webp" alt="구렛나루 슈가링왁싱 전(왼쪽)과 후(오른쪽)" width="900" height="574" loading="lazy" decoding="async" /><p class="chips" aria-hidden="true" lang="en"><span>BEFORE</span><span>AFTER</span></p><figcaption><span lang="en">FACE</span> – 구렛나루</figcaption></figure>
+        <figure><img src="hw-ba-nape-v01.webp" alt="뒷목 슈가링왁싱 전(왼쪽)과 후(오른쪽)" width="900" height="573" loading="lazy" decoding="async" /><p class="chips" aria-hidden="true" lang="en"><span>BEFORE</span><span>AFTER</span></p><figcaption><span lang="en">FACE</span> – 뒷목</figcaption></figure>
+        <figure><img src="hw-ba-underarm-v01.webp" alt="겨드랑이 슈가링왁싱 전(왼쪽)과 후(오른쪽)" width="900" height="574" loading="lazy" decoding="async" /><p class="chips" aria-hidden="true" lang="en"><span>BEFORE</span><span>AFTER</span></p><figcaption><span lang="en">BODY</span> – 겨드랑이</figcaption></figure>
+        <figure><img src="hw-ba-belly-v01.webp" alt="복부 슈가링왁싱 전(왼쪽)과 후(오른쪽)" width="900" height="574" loading="lazy" decoding="async" /><p class="chips" aria-hidden="true" lang="en"><span>BEFORE</span><span>AFTER</span></p><figcaption><span lang="en">BODY</span> – 복부</figcaption></figure>
+        <figure><img src="hw-ba-leghalf-v01.webp" alt="다리 half 슈가링왁싱 전(왼쪽)과 후(오른쪽)" width="900" height="574" loading="lazy" decoding="async" /><p class="chips" aria-hidden="true" lang="en"><span>BEFORE</span><span>AFTER</span></p><figcaption><span lang="en">BODY</span> – 다리 half</figcaption></figure>
+        <figure><img src="hw-ba-legfull-v01.webp" alt="다리 전체 슈가링왁싱 전(왼쪽)과 후(오른쪽)" width="900" height="584" loading="lazy" decoding="async" /><p class="chips" aria-hidden="true" lang="en"><span>BEFORE</span><span>AFTER</span></p><figcaption><span lang="en">BODY</span> – 다리 전체</figcaption></figure>
+        <figure class="tb"><img src="hw-ba-arm-v01.webp" alt="팔 전체 슈가링왁싱 전(위)과 후(아래)" width="900" height="717" loading="lazy" decoding="async" /><p class="chips" aria-hidden="true" lang="en"><span>BEFORE</span><span>AFTER</span></p><figcaption><span lang="en">BODY</span> – 팔 전체</figcaption></figure>
+        <figure><img src="hw-ba-hand-v01.webp" alt="손 슈가링왁싱 전(왼쪽)과 후(오른쪽)" width="900" height="574" loading="lazy" decoding="async" /><p class="chips" aria-hidden="true" lang="en"><span>BEFORE</span><span>AFTER</span></p><figcaption><span lang="en">BODY</span> – 손</figcaption></figure>
+        <figure><img src="hw-ba-foot-v01.webp" alt="발 슈가링왁싱 전(왼쪽)과 후(오른쪽)" width="900" height="434" loading="lazy" decoding="async" /><p class="chips" aria-hidden="true" lang="en"><span>BEFORE</span><span>AFTER</span></p><figcaption><span lang="en">BODY</span> – 발</figcaption></figure>
+      </div>
+      <div class="subhead reveal"><p class="en" lang="en">EYELASH</p><h3 lang="en">Eyelash Perm</h3></div>
+      <div class="lashes reveal">
+        <img src="hw-lash1-v01.webp" alt="속눈썹펌 후 옆에서 본 눈매" width="700" height="700" loading="lazy" decoding="async" />
+        <img src="hw-lash2-v01.webp" alt="속눈썹펌 후 위에서 본 두 눈" width="700" height="700" loading="lazy" decoding="async" />
+        <img src="hw-lash3-v01.webp" alt="속눈썹펌 후 비스듬히 본 두 눈" width="700" height="700" loading="lazy" decoding="async" />
+        <img src="hw-lash4-v01.webp" alt="속눈썹펌 후 눈매 클로즈업" width="700" height="700" loading="lazy" decoding="async" />
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="room" aria-labelledby="ro-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="no" lang="en">06</p>
         <h2 class="h2" id="ro-h" lang="en">The Room<span class="dot" aria-hidden="true">.</span></h2>
         <p class="ko">관리실</p>
       </div>
@@ -389,7 +445,7 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
   <section class="sec visit" id="visit" aria-labelledby="vi-h">
     <div class="wrap">
       <div class="head reveal">
-        <p class="no" lang="en">06</p>
+        <p class="no" lang="en">07</p>
         <h2 class="h2" id="vi-h" lang="en">Visit<span class="dot" aria-hidden="true">.</span></h2>
         <p class="ko">오시는 길</p>
       </div>
